@@ -44,6 +44,8 @@ EXTRA_PLANS = {
 FAR_PUT_CONFIG = Path("work/far-put-paper.json")
 # The buy-the-dip call spread on its own account, on the owner's word (17 Nov 2026).
 DIP_CONFIG = Path("work/dip-spread-paper.json")
+# The VIXCRUSH call on its own account, on the owner's word (2 Dec 2026).
+VIXCRUSH_CONFIG = Path("work/vixcrush-paper.json")
 
 
 @dataclass(frozen=True)
@@ -98,6 +100,8 @@ def local_services(python: str, windows: bool = sys.platform == "win32") -> list
           if FAR_PUT_CONFIG.exists() else []),
         *([Service("dip-runner", (python, "-u", "-m", "apps.dip_runner.main"))]
           if DIP_CONFIG.exists() else []),
+        *([Service("vixcrush-runner", (python, "-u", "-m", "apps.vixcrush_runner.main"))]
+          if VIXCRUSH_CONFIG.exists() else []),
         Service("recorder", (python, "-u", "-m", "apps.recorder.main",
                              "--data-dir", "work/recorder-data")),
         Service("alert-relay", (python, "-u", "-m", "apps.alert_relay.main")),

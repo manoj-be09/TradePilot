@@ -125,48 +125,64 @@ class DipRunner:
         if chain.expiry != expiry or chain.underlying_spot is None or (
                 chain.quality and chain.quality.status == "FAIL"):
             return "NO_DATA"
-        closes = await self._closes(today)
-        if len(closes) < LOOKBACK:
+        signal = await self.signal(chain, today)
+        if signal is None:
             return "NO_DATA"
-        if not fell_enough(chain.underlying_spot, closes):
+        if not signal:
             self.finished = today
             return "NO_SIGNAL"
-        strikes = choose_strikes(chain)
-        if strikes is None:
+        request = self.request(expiry, chain)
+        if request is None:
             return "NO_STRIKES"  # retried each cycle until the window closes
-        return await self._open(expiry, strikes, today)
+        return await self._open(request, today)
 
-    async def _open(self, expiry: date, strikes: tuple[Decimal, Decimal], today: date) -> str:
+    async def signal(self, chain: OptionChain, today: date) -> bool | None:
+        """True to trade today, False for no signal, None when the inputs are missing."""
+        closes = await self._closes(today)
+        if len(closes) < LOOKBACK or chain.underlying_spot is None:
+            return None
+        return fell_enough(chain.underlying_spot, closes)
+
+    def request(self, expiry: date, chain: OptionChain) -> PaperTradeCreateRequest | None:
+        strikes = choose_strikes(chain)
+        return None if strikes is None else spread_request(expiry, strikes)
+
+    key_prefix, name, label = "dip_v1", NAME, "Dip call spread"
+
+    async def _open(self, request: PaperTradeCreateRequest, today: date) -> str:
         with self.factory() as session:
             user = session.scalar(select(User).where(User.email == self.user_email))
             if user is None or not user.active:
-                logger.error("The dip spread account is missing or inactive")
+                logger.error("The %s account is missing or inactive", self.label)
                 return "NO_ACCOUNT"
             try:
                 # One trade per expiry: the key repeats for every signal day aimed at it.
-                await self.open_trade(spread_request(expiry, strikes), user, session,
-                                      f"dip_v1_{expiry:%Y%m%d}", self.provider,
-                                      exit_policy=EXIT_POLICY, custom_name=NAME)
+                await self.open_trade(request, user, session,
+                                      f"{self.key_prefix}_{request.expiry:%Y%m%d}", self.provider,
+                                      exit_policy=EXIT_POLICY, custom_name=self.name)
             except HTTPException as error:
                 session.rollback()
-                logger.warning("Dip spread not opened: %s %s", error.status_code, error.detail)
+                logger.warning("%s not opened: %s %s", self.label, error.status_code, error.detail)
                 return "BLOCKED"  # the idempotency key makes a retry safe
         self.finished = today
-        logger.warning("Dip call spread opened (paper, not promoted): buy %s, sell %s CE, %s",
-                       *strikes, expiry)
+        logger.warning("%s opened (paper, not promoted): %s, %s", self.label,
+                       [(leg.side, leg.strike, leg.option_type)
+                        for leg in request.custom_legs or []], request.expiry)
         return "OPENED"
 
 
-async def serve(config: Path, interval_seconds: float, once: bool) -> None:
+async def serve(config: Path, interval_seconds: float, once: bool,
+                runner_class: type[DipRunner] | None = None) -> None:
     from apps.api.main import _open_paper_trade_with_provider
     from packages.market_data.provider import get_market_data_provider
 
+    runner_class = runner_class or DipRunner
     if not config.exists():
-        logger.info("No %s; the dip spread is off", config)
+        logger.info("No %s; the %s is off", config, runner_class.label)
         return
     data: dict[str, Any] = json.loads(config.read_text(encoding="utf-8"))
-    runner = DipRunner(build_session_factory(), get_market_data_provider(),
-                       data["user_email"], _open_paper_trade_with_provider)
+    runner = runner_class(build_session_factory(), get_market_data_provider(),
+                          data["user_email"], _open_paper_trade_with_provider)
     while True:
         try:
             status = await runner.cycle(datetime.now(timezone.utc))
@@ -178,11 +194,12 @@ async def serve(config: Path, interval_seconds: float, once: bool) -> None:
         await asyncio.sleep(interval_seconds)
 
 
-def main() -> None:
+def main(runner_class: type[DipRunner] | None = None, config: Path = CONFIG,
+         description: str | None = __doc__) -> None:
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
     logging.getLogger("httpx").setLevel(logging.WARNING)
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--config", type=Path, default=CONFIG)
+    parser = argparse.ArgumentParser(description=description)
+    parser.add_argument("--config", type=Path, default=config)
     parser.add_argument("--interval", type=float, default=60.0)
     parser.add_argument("--once", action="store_true")
     parser.add_argument("--setup", action="store_true",
@@ -193,10 +210,10 @@ def main() -> None:
         if not args.user_email:
             parser.error("--setup needs --user-email")
         created = setup(build_session_factory(), args.config, args.user_email)
-        logger.info("Dip spread account %s; config saved to %s",
+        logger.info("Account %s; config saved to %s",
                     "created" if created else "already existed", args.config)
         return
-    asyncio.run(serve(args.config, args.interval, args.once))
+    asyncio.run(serve(args.config, args.interval, args.once, runner_class))
 
 
 if __name__ == "__main__":

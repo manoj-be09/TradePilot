@@ -111,6 +111,11 @@ def main() -> None:
             connection.execute(text(
                 "ALTER TABLE equity_validation_studies ADD COLUMN dataset_manifest JSON"
             ))
+        # The Wingspan research store is append-only here too (same triggers as 0045).
+        wingspan = (Path(__file__).resolve().parents[2]
+                    / "alembic/versions/0045_wingspan_forecasts.py")
+        for statement in run_path(str(wingspan))["append_only_statements"]("sqlite"):
+            connection.execute(text(statement))
         # Local create_all bypasses Alembic; seed the same immutable v1 catalog.
         seed_path = (
             Path(__file__).resolve().parents[2] / "alembic/versions/0014_strategy_catalog.py"

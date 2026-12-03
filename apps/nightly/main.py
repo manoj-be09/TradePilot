@@ -7,7 +7,10 @@ learning loop (when work/learning/hypotheses.json exists) over the imported hist
 step is logged and the next step still runs. A ledger mismatch
 already pauses new paper cash actions by itself. Every 30 minutes it also settles NIFTY paper
 trades still open after their expiry at NSE's archived official close; otherwise it only reads
-the account, and it places no broker orders.
+the account, and it places no broker orders. After 16:30 IST it also issues the next session's
+Wingspan research forecasts (simulated statistical estimates, not advice; nothing reads them for
+trading) and attaches the previous session's outcomes, retrying every 30 minutes until 22:00
+while the evening's data is not yet confirmed.
 """
 
 import argparse
@@ -47,6 +50,10 @@ from packages.broker_upstox.portfolio import PortfolioReader, reconcile_position
 from packages.database.models import PaperAccount, User
 from packages.database.session import build_session_factory
 from packages.database.sqlite_backup import BackupError, backup_database
+from packages.forecasting.gift_nifty import record as record_gift_nifty
+from packages.forecasting.wingspan_models import active_models
+from packages.forecasting.wingspan_store import run_daily as run_wingspan_daily
+from packages.forecasting.wingspan_store import write_weekly as write_wingspan_weekly
 from packages.history.loader import load_histories
 from packages.history.spreads import recorded_option_quotes
 from packages.learning.engine import link_paper_trades, load_hypotheses, run_learning
@@ -77,6 +84,9 @@ RECORDED_LOOKBACK = timedelta(days=60)
 TEMPLATE_HALF_SPREAD_PCT = Decimal("0.25")
 # NSE posts the expiry-day archive that evening; a trade counts as expired from midnight.
 SETTLE_EVERY = timedelta(minutes=30)
+WINGSPAN_RETRY = timedelta(minutes=30)
+WINGSPAN_LAST_TRY = time(22, 5)
+GIFT_MORNING = (time(8, 46), time(9, 10))
 
 
 def disk_free_gb(path: Path) -> float:
@@ -305,6 +315,43 @@ def run_once(
     return results
 
 
+def run_wingspan(factory: sessionmaker[Session], now: datetime) -> tuple[str, bool]:
+    """Issue Wingspan's research forecasts; returns (summary, retry later). Never raises."""
+    try:
+        run = run_wingspan_daily(factory, active_models(), now)
+        for line in run.issued + run.attached:
+            logger.info("Wingspan: %s", line)
+        for line in run.held + run.problems:
+            logger.warning("Wingspan: %s", line)
+        with factory() as session:
+            report = write_wingspan_weekly(session, [model.key for model in active_models()], now)
+        if report is not None:
+            logger.info("Wingspan: weekly scorecard at %s", report)
+        return run.summary(), run.retry
+    except Exception as error:  # noqa: BLE001 - research must never stop the nightly loop
+        logger.error("Wingspan failed: %s", type(error).__name__)
+        return "FAILED", True
+
+
+def record_gift_snapshot(now: datetime) -> str:
+    """Keep the day's ~08:45 GIFT Nifty candle (private research record). Never raises."""
+    local = now.astimezone(IST)
+    if local.weekday() >= 5:
+        return "SKIPPED_WEEKEND"
+    try:
+        return record_gift_nifty(local.date(), now)
+    except Exception as error:  # noqa: BLE001 - research must never stop the nightly loop
+        logger.warning("GIFT Nifty snapshot failed: %s", type(error).__name__)
+        return "FAILED"
+
+
+def wingspan_due(now: datetime, done: date | None, next_try: datetime | None) -> bool:
+    local = now.astimezone(IST)
+    if local.time() < RUN_AFTER or done == local.date():
+        return False
+    return next_try is None or now >= next_try
+
+
 def settle_expired(factory: sessionmaker[Session]) -> None:
     """Settle paper trades left open after expiry; a failed attempt waits for the next one."""
     try:
@@ -328,12 +375,30 @@ def main() -> None:
     if (REPORTS / f"{today.isoformat()}.md").exists() and any(BACKUPS.glob(f"*{today:%Y%m%d}*.db")):
         last_run = today
     last_settled: datetime | None = None
+    wingspan_done: date | None = None
+    wingspan_next: datetime | None = None
+    gift_recorded: date | None = None
     while True:
         now = datetime.now(timezone.utc)
         if args.once or due(now, last_run):
             results = run_once(factory, plan, DATABASE, BACKUPS, REPORTS, now)
             logger.info("Nightly: %s", results)
             last_run = now.astimezone(IST).date()
+        local_now = now.astimezone(IST)
+        if (GIFT_MORNING[0] <= local_now.time() <= GIFT_MORNING[1]
+                and gift_recorded != local_now.date()):
+            if record_gift_snapshot(now).startswith(("recorded", "already")):
+                gift_recorded = local_now.date()
+        if args.once or wingspan_due(now, wingspan_done, wingspan_next):
+            if gift_recorded != local_now.date():  # evening backfill if the morning was missed
+                logger.info("GIFT Nifty: %s", record_gift_snapshot(now))
+                gift_recorded = local_now.date()
+            summary, retry = run_wingspan(factory, now)
+            logger.info("Wingspan: %s", summary)
+            if retry and now.astimezone(IST).time() < WINGSPAN_LAST_TRY:
+                wingspan_next = now + WINGSPAN_RETRY
+            else:
+                wingspan_done, wingspan_next = now.astimezone(IST).date(), None
         if args.once or last_settled is None or now - last_settled >= SETTLE_EVERY:
             settle_expired(factory)
             last_settled = now

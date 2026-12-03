@@ -979,3 +979,53 @@ class LiveOrderEvent(Base):
     broker_status: Mapped[str | None] = mapped_column(String(64))
     occurred_at: Mapped[datetime] = mapped_column(DateTime(timezone=True),
                                                   default=monotonic_utc_now)
+
+
+WINGSPAN_FORECAST_STATUSES = ("ISSUED", "ABSTAINED")
+
+
+class WingspanForecast(Base):
+    """One issued research forecast (or abstention): append-only, never edited after issue.
+
+    Simulated statistical estimate for research; nothing reads it for trading, ranking,
+    sizing or risk.
+    """
+
+    __tablename__ = "wingspan_forecasts"
+    __table_args__ = (
+        UniqueConstraint("index_code", "target_session", "model_version",
+                         name="uq_wingspan_forecast"),
+        CheckConstraint("status IN ('ISSUED', 'ABSTAINED')", name="ck_wingspan_forecast_status"),
+        Index("ix_wingspan_forecasts_target", "target_session"),
+    )
+
+    id: Mapped[UUID] = mapped_column(Uuid, primary_key=True, default=uuid4)
+    index_code: Mapped[str] = mapped_column(String(16))
+    target_session: Mapped[date] = mapped_column(Date)
+    model_version: Mapped[str] = mapped_column(String(48))
+    issued_at: Mapped[datetime] = mapped_column(DateTime(timezone=True))
+    inputs_as_of: Mapped[date | None] = mapped_column(Date)
+    data_received_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
+    dataset_digest: Mapped[str | None] = mapped_column(String(64))
+    spec_digest: Mapped[str] = mapped_column(String(64))
+    code_digest: Mapped[str] = mapped_column(String(64))
+    status: Mapped[str] = mapped_column(String(12))
+    abstention_reason: Mapped[str | None] = mapped_column(String(64))
+    outputs: Mapped[dict[str, Any]] = mapped_column(PortableJSON)
+
+
+class WingspanOutcome(Base):
+    """The realized session and scores for one forecast, attached later; append-only."""
+
+    __tablename__ = "wingspan_outcomes"
+    __table_args__ = (
+        UniqueConstraint("forecast_id", name="uq_wingspan_outcome_forecast"),
+        CheckConstraint("status IN ('SCORED', 'UNAVAILABLE')", name="ck_wingspan_outcome_status"),
+    )
+
+    id: Mapped[UUID] = mapped_column(Uuid, primary_key=True, default=uuid4)
+    forecast_id: Mapped[UUID] = mapped_column(Uuid, ForeignKey("wingspan_forecasts.id"))
+    recorded_at: Mapped[datetime] = mapped_column(DateTime(timezone=True))
+    status: Mapped[str] = mapped_column(String(12))
+    outcome: Mapped[dict[str, Any]] = mapped_column(PortableJSON)
+    scores: Mapped[dict[str, Any]] = mapped_column(PortableJSON)

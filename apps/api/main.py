@@ -98,6 +98,7 @@ from apps.api.strategy_schemas import (
     StrategyVersionResponse,
 )
 from apps.api.watchlist_schemas import WatchlistAddRequest, WatchlistItemResponse
+from apps.api.wingspan import router as wingspan_router
 from packages.backtesting.contracts import (
     OptionsBacktestResult,
     OptionsBacktestRunRecord,
@@ -264,6 +265,7 @@ app.include_router(equity_router)
 app.include_router(futures_router)
 app.include_router(research_router)
 app.include_router(market_outlook_router)
+app.include_router(wingspan_router)
 app.include_router(live_router)
 app.add_middleware(
     CORSMiddleware,

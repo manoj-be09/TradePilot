@@ -170,3 +170,26 @@ Each extra plan runs on its own account and only once its file exists; restart t
 3. For an index other than NIFTY, pass the same `--underlying SENSEX` to both steps. The versions pin the index and the plan records it, so the runner reads that index's chain on its own session. The supervisor's `sensex-runner` runs `work/forward-sensex-paper.json`, which carries the main account's 8 kept templates on SENSEX (owner, 20 Nov 2026). SENSEX versions allow a whole-chain median spread of up to 25% instead of NIFTY's 10%: SENSEX's illiquid far strikes keep that median near 13% even when at-the-money quotes are about 0.3% wide. The per-leg spread check at entry is the same for both.
 
 The nightly job scores the template rules after 16:30 IST from the imported 5-minute history (`template_rules` in its log line). Their stages are on Research under "Research rule engine". Simulated paper only, not investment advice.
+
+## Wingspan research forecasts (owner only)
+
+Simulated statistical estimates for research, not investment advice. Nothing in Wingspan feeds paper or live trading, strategy ranking, sizing or risk limits.
+
+**How it runs.** The supervisor's nightly job issues the next session's forecasts for NIFTY 50 and SENSEX after 16:30 IST: frozen v1 always, and v2 once `packages/forecasting/data/wingspan_v2_frozen.json` exists. Each run refreshes the private raw store in `work/wingspan/daily_raw/` (Upstox public daily candles with no credential, Yahoo as a cross-check, NSE's daily index archive), checks Upstox's NSE and BSE session hours, and attaches the previous session's outcome and scores. If the latest session is not yet confirmed by a second source it tries again every 30 minutes; from 22:00 IST it records an abstention with the reason instead. Forecasts and outcomes go to the append-only `wingspan_forecasts` and `wingspan_outcomes` tables (migration 0045; the database refuses edits and deletes). Each Monday a private scorecard is written to `work/wingspan/forward/scorecard-<year>-W<week>.md`. Between 08:46 and 09:10 IST on weekdays the job also keeps the day's 08:45 GIFT Nifty minute candle in `work/wingspan/gift_nifty/snapshots.jsonl` (private, for a later pre-open study; nothing uses it yet).
+
+**First run.** The first refresh downloads about 3,700 NSE archive files (one per day since 2012) and takes 30 to 60 minutes; later runs fetch one file a day. To do it by hand before the evening: `.venv\Scripts\python.exe -I scripts\wingspan-forecast.py`, which prints the forecast without recording it (add `--store` to record it exactly as the nightly job does).
+
+**How to check it.**
+- Home page (owner account): the "Next session ranges (research)" card shows tomorrow's bands and the track record, or "Unavailable" with the reason.
+- `work/logs/nightly.log`: lines starting `Wingspan:` show `target <date>, issued N, held N, outcomes N`.
+- `GET /analytics/wingspan` (owner token) returns the same data as the card.
+
+**What the card's "Unavailable" reasons mean and what to do.**
+- `latest_session_unconfirmed`, `latest_session_missing`, `vix_unconfirmed`: a second source (Yahoo or NSE's archive) had not posted the session by 22:00. Usually clears the next day; nothing to do unless it repeats.
+- `latest_session_disputed` or `implausible_move`: sources disagree, or a move beyond 20%. Compare the session on NSE's site with Yahoo; the forecast stays off until the data agree. Never edit the raw files to force it.
+- `code_changed`: the model code differs from the frozen version (for example after a pull that touched `packages/forecasting/`). v1 never changes; revert the change or freeze a new version through a new study.
+- `exchanges_disagree`, `special_session`: NSE and BSE list different sessions, or a Muhurat/weekend session; expected, no action.
+- `rolling 60-session 80% band coverage ... outside 65-92%`: the bands have stopped being reliable; the card is suppressed automatically. Leave it running and review at the next decision review.
+- `the nightly run is behind`: the supervisor or nightly job is not running; check `work/logs/nightly.log` and restart the supervisor.
+
+**Rules.** Draw no conclusion before 60 scored sessions per index; the decision review (whether v2 replaces v1, by the rule in `WINGSPAN_V2_REPORT.md`) is at 120+ sessions. Never commit anything under `work/`, and never delete or edit rows in the Wingspan tables.

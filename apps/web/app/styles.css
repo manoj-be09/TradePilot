@@ -1331,3 +1331,6 @@ a.sidebar-action-button { display: flex; align-items: center; justify-content: c
 .trade-filter { gap: 4px; }
 .trade-filter button { min-height: 34px; padding: 5px 10px; font-size: 13px; }
 .trade-filter button span { padding: 1px 5px; }
+.wingspan-card { margin-top: 12px; }
+.wingspan-label strong { color: var(--ink); font-weight: 600; }
+.wingspan-index small { line-height: 1.5; font-variant-numeric: tabular-nums; }

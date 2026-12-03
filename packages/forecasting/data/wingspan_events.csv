@@ -1,0 +1,527 @@
+date,category,name,scheduled,known_at,known_basis,source_url
+2008-01-16,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_01162008.htm
+2008-01-22,fomc,FOMC policy decision (unscheduled),false,2008-01-22,announced on the day,https://www.federalreserve.gov/monetarypolicy/fomchistorical2008.htm
+2008-01-29,rbi_policy,RBI policy decision: Third Quarter Review of Annual Monetary Policy for the Year 2007-08,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2008-01-30,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2008.htm
+2008-02-20,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_02202008.htm
+2008-03-11,fomc,FOMC policy decision (unscheduled),false,2008-03-11,announced on the day,https://www.federalreserve.gov/monetarypolicy/fomchistorical2008.htm
+2008-03-14,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_03142008.htm
+2008-03-18,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2008.htm
+2008-04-16,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_04162008.htm
+2008-04-29,rbi_policy,RBI policy decision: Annual Policy Statement for the Year 2008-09,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2008-04-30,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2008.htm
+2008-05-14,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_05142008.htm
+2008-06-13,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_06132008.htm
+2008-06-25,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2008.htm
+2008-07-16,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_07162008.htm
+2008-07-29,rbi_policy,RBI policy decision: First Quarter Review of Annual Statement on Monetary Policy for the Year 2008-09,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2008-08-05,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2008.htm
+2008-08-14,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_08142008.htm
+2008-09-16,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2008.htm
+2008-09-16,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_09162008.htm
+2008-10-08,fomc,FOMC policy decision (unscheduled),false,2008-10-08,announced on the day,https://www.federalreserve.gov/monetarypolicy/fomchistorical2008.htm
+2008-10-16,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_10162008.htm
+2008-10-24,rbi_policy,RBI policy decision: Mid-Term Review of Annual Policy for the Year 2008-09,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2008-10-29,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2008.htm
+2008-11-19,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_11192008.htm
+2008-12-16,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2008.htm
+2008-12-16,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_12162008.htm
+2009-01-16,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_01162009.htm
+2009-01-27,rbi_policy,RBI policy decision: Third Quarter Review of Monetary Policy 2008-09,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2009-01-28,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2009.htm
+2009-02-20,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_02202009.htm
+2009-03-18,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2009.htm
+2009-03-18,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_03182009.htm
+2009-04-15,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_04152009.htm
+2009-04-21,rbi_policy,RBI policy decision: Annual Policy Statement for the Year 2009-10,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2009-04-29,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2009.htm
+2009-05-15,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_05152009.htm
+2009-06-17,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_06172009.htm
+2009-06-24,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2009.htm
+2009-07-15,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_07152009.htm
+2009-07-28,rbi_policy,RBI policy decision: First Quarter Review of Statement on Monetary Policy for the Year 2009-10,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2009-08-12,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2009.htm
+2009-08-14,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_08142009.htm
+2009-09-16,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_09162009.htm
+2009-09-23,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2009.htm
+2009-10-15,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_10152009.htm
+2009-10-27,rbi_policy,RBI policy decision: Second Quarter Review of Monetary Policy for the Year 2009-10,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2009-11-04,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2009.htm
+2009-11-18,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_11182009.htm
+2009-12-16,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2009.htm
+2009-12-16,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_12162009.htm
+2010-01-15,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_01152010.htm
+2010-01-27,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2010.htm
+2010-01-29,rbi_policy,RBI policy decision: Third Quarter Review of Monetary Policy for the Year 2009-10,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2010-02-19,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_02192010.htm
+2010-03-16,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2010.htm
+2010-03-18,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_03182010.htm
+2010-04-14,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_04142010.htm
+2010-04-20,rbi_policy,RBI policy decision: Annual Policy Statement for the Year 2010-11,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2010-04-28,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2010.htm
+2010-05-09,fomc,FOMC policy decision (unscheduled),false,2010-05-09,announced on the day,https://www.federalreserve.gov/monetarypolicy/fomchistorical2010.htm
+2010-05-19,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_05192010.htm
+2010-06-17,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_06172010.htm
+2010-06-23,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2010.htm
+2010-07-16,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_07162010.htm
+2010-07-27,rbi_policy,RBI policy decision: First Quarter Review of Statement on Monetary Policy for the Year 2010-11,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2010-08-10,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2010.htm
+2010-08-13,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_08132010.htm
+2010-09-16,rbi_policy,RBI policy decision: Mid-Quarter Monetary Policy Review : September 2010,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2010-09-17,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_09172010.htm
+2010-09-21,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2010.htm
+2010-10-15,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_10152010.htm
+2010-11-02,rbi_policy,RBI policy decision: Second Quarter Review of Monetary Policy 2010-11,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2010-11-03,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2010.htm
+2010-11-17,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_11172010.htm
+2010-12-14,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2010.htm
+2010-12-15,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_12152010.htm
+2010-12-16,rbi_policy,RBI policy decision: Mid-Quarter Monetary Policy Review: December 2010,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2011-01-14,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_01142011.htm
+2011-01-25,rbi_policy,RBI policy decision: Third Quarter Review of Monetary Policy 2010-11,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2011-01-26,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2011.htm
+2011-02-17,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_02172011.htm
+2011-03-15,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2011.htm
+2011-03-17,rbi_policy,RBI policy decision: Mid-Quarter Monetary Policy Review: March 2011,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2011-03-17,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_03172011.htm
+2011-04-15,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_04152011.htm
+2011-04-27,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2011.htm
+2011-05-03,rbi_policy,RBI policy decision: Annual Policy Statement for the Year 2011-12,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2011-05-13,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_05132011.htm
+2011-06-15,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_06152011.htm
+2011-06-16,rbi_policy,RBI policy decision: Mid-Quarter Monetary Policy Review: June 2011,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2011-06-22,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2011.htm
+2011-07-15,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_07152011.htm
+2011-07-26,rbi_policy,RBI policy decision: First Quarter Review of Statement on Monetary Policy for the Year 2011-12,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2011-08-09,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2011.htm
+2011-08-18,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_08182011.htm
+2011-09-15,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_09152011.htm
+2011-09-16,rbi_policy,RBI policy decision: Mid-Quarter Monetary Policy Review: September 2011,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2011-09-21,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2011.htm
+2011-10-19,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_10192011.htm
+2011-10-25,rbi_policy,RBI policy decision: Second Quarter Review of Statement on Monetary Policy for the Year 2011-12,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2011-11-02,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2011.htm
+2011-11-16,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_11162011.htm
+2011-12-13,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2011.htm
+2011-12-16,rbi_policy,RBI policy decision: Mid-Quarter Review of Monetary Policy for 2011-12,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2011-12-16,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_12162011.htm
+2012-01-19,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_01192012.htm
+2012-01-24,rbi_policy,RBI policy decision: Third Quarter Review of Monetary Policy for 2011-12,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2012-01-25,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2012.htm
+2012-02-17,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_02172012.htm
+2012-03-13,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2012.htm
+2012-03-15,rbi_policy,RBI policy decision: Mid-Quarter Review of Monetary Policy for 2011-12,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2012-03-16,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_03162012.htm
+2012-04-13,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_04132012.htm
+2012-04-17,rbi_policy,RBI policy decision: Annual Policy Statement for the Year 2012-13,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2012-04-25,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2012.htm
+2012-05-15,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_05152012.htm
+2012-06-14,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_06142012.htm
+2012-06-18,rbi_policy,RBI policy decision: Mid-Quarter Review of Monetary Policy 2012-13,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2012-06-20,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2012.htm
+2012-07-17,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_07172012.htm
+2012-07-31,rbi_policy,RBI policy decision: First Quarter Review of Monetary Policy 2012-13,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2012-08-01,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2012.htm
+2012-08-15,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_08152012.htm
+2012-09-13,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2012.htm
+2012-09-14,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_09142012.htm
+2012-09-17,rbi_policy,RBI policy decision: Mid-Quarter Review of Monetary Policy 2012-13,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2012-10-16,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_10162012.htm
+2012-10-24,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2012.htm
+2012-10-30,rbi_policy,RBI policy decision: Second Quarter Review of Monetary Policy - 2012-13,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2012-11-15,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_11152012.htm
+2012-12-12,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2012.htm
+2012-12-14,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_12142012.htm
+2012-12-18,rbi_policy,RBI policy decision: Mid-Quarter Review of Monetary Policy 2012-13,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2013-01-16,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_01162013.htm
+2013-01-29,rbi_policy,RBI policy decision: Third Quarter Review of Monetary Policy 2012-13,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2013-01-30,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2013.htm
+2013-02-21,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_02212013.htm
+2013-03-15,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_03152013.htm
+2013-03-19,rbi_policy,RBI policy decision: Mid-Quarter Review of Monetary Policy 2012-13,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2013-03-20,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2013.htm
+2013-04-16,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_04162013.htm
+2013-05-01,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2013.htm
+2013-05-03,rbi_policy,RBI policy decision: Annual Policy Statement for the Year 2013-14,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2013-05-16,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_05162013.htm
+2013-06-17,rbi_policy,RBI policy decision: Mid-Quarter Review of Monetary Policy 2013-2014,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2013-06-18,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_06182013.htm
+2013-06-19,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2013.htm
+2013-07-16,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_07162013.htm
+2013-07-30,rbi_policy,RBI policy decision: First Quarter Review of Monetary Policy 2013-14,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2013-07-31,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2013.htm
+2013-08-15,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_08152013.htm
+2013-09-17,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_09172013.htm
+2013-09-18,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2013.htm
+2013-09-20,rbi_policy,RBI policy decision: Mid-Quarter Review of Monetary Policy 2013-14,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2013-10-29,rbi_policy,RBI policy decision: Second Quarter Review of Monetary Policy 2013-14,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2013-10-30,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2013.htm
+2013-10-30,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_10302013.htm
+2013-11-20,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_11202013.htm
+2013-12-17,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_12172013.htm
+2013-12-18,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2013.htm
+2013-12-18,rbi_policy,RBI policy decision: Mid-Quarter Review of Monetary Policy 2013-2014,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2014-01-16,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_01162014.htm
+2014-01-28,rbi_policy,RBI policy decision: Third Quarter Review of Monetary Policy 2013-14,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2014-01-29,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2014.htm
+2014-02-20,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_02202014.htm
+2014-03-18,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_03182014.htm
+2014-03-19,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2014.htm
+2014-04-01,rbi_policy,RBI policy decision: First Bi-monthly Monetary Policy 2014-15,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2014-04-15,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_04152014.htm
+2014-04-30,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2014.htm
+2014-05-15,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_05152014.htm
+2014-06-03,rbi_policy,RBI policy decision: Second Bi-monthly Monetary Policy 2014-15,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2014-06-17,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_06172014.htm
+2014-06-18,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2014.htm
+2014-07-22,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_07222014.htm
+2014-07-30,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2014.htm
+2014-08-05,rbi_policy,RBI policy decision: Third Bi-monthly Monetary Policy 2014-15,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2014-08-19,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_08192014.htm
+2014-09-17,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2014.htm
+2014-09-17,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_09172014.htm
+2014-09-30,rbi_policy,RBI policy decision: Fourth Bi-monthly Monetary Policy 2014-15,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2014-10-22,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_10222014.htm
+2014-10-29,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2014.htm
+2014-11-20,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_11202014.htm
+2014-12-02,rbi_policy,RBI policy decision: Fifth Bi-monthly Monetary Policy 2014-15,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2014-12-17,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2014.htm
+2014-12-17,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_12172014.htm
+2015-01-15,rbi_policy,RBI policy decision: Statement on Monetary Policy (off-cycle),false,2015-01-15,announced on the day,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2015-01-16,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_01162015.htm
+2015-01-28,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2015.htm
+2015-02-03,rbi_policy,RBI policy decision: Sixth Bi-monthly Monetary Policy 2014-15,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2015-02-26,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_02262015.htm
+2015-03-04,rbi_policy,RBI policy decision: Statement on Monetary Policy (off-cycle),false,2015-03-04,announced on the day,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2015-03-18,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2015.htm
+2015-03-24,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_03242015.htm
+2015-04-07,rbi_policy,RBI policy decision: First Bi-monthly Policy Statement for the year 2015-16,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2015-04-17,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_04172015.htm
+2015-04-29,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2015.htm
+2015-05-22,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_05222015.htm
+2015-06-02,rbi_policy,RBI policy decision: Second Bi-monthly Policy Statement for the year 2015-16,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2015-06-17,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2015.htm
+2015-06-18,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_06182015.htm
+2015-07-17,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_07172015.htm
+2015-07-29,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2015.htm
+2015-08-04,rbi_policy,RBI policy decision: Third Bi-monthly Policy Statement for the year 2015-16,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2015-08-19,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_08192015.htm
+2015-09-16,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_09162015.htm
+2015-09-17,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2015.htm
+2015-09-29,rbi_policy,RBI policy decision: Fourth Bi-monthly Policy Statement for the year 2015-16,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2015-10-15,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_10152015.htm
+2015-10-28,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2015.htm
+2015-11-17,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_11172015.htm
+2015-12-01,rbi_policy,RBI policy decision: Fifth Bi-monthly Policy Statement for the year 2015-16,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2015-12-15,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_12152015.htm
+2015-12-16,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2015.htm
+2016-01-20,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_01202016.htm
+2016-01-27,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2016.htm
+2016-02-02,rbi_policy,RBI policy decision: Sixth Bi-monthly Policy Statement for the year 2015-16,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2016-02-19,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_02192016.htm
+2016-03-16,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2016.htm
+2016-03-16,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_03162016.htm
+2016-04-05,rbi_policy,RBI policy decision: First Bi-monthly Policy Statement for the year 2016-17,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2016-04-14,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_04142016.htm
+2016-04-27,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2016.htm
+2016-05-17,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_05172016.htm
+2016-06-07,rbi_policy,RBI policy decision: Second Bi-monthly Policy Statement for the year 2016-17,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2016-06-15,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2016.htm
+2016-06-16,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_06162016.htm
+2016-07-15,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_07152016.htm
+2016-07-27,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2016.htm
+2016-08-09,rbi_policy,RBI policy decision: Third Bi-monthly Policy Statement for the year 2016-17,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2016-08-16,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_08162016.htm
+2016-09-16,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_09162016.htm
+2016-09-21,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2016.htm
+2016-10-04,rbi_policy,RBI policy decision: Fourth Bi-monthly Policy Statement for the year 2016-17,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2016-10-18,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_10182016.htm
+2016-11-02,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2016.htm
+2016-11-17,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_11172016.htm
+2016-12-07,rbi_policy,RBI policy decision: Fifth Bi-monthly Policy Statement for the year 2016-17,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2016-12-14,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2016.htm
+2016-12-15,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_12152016.htm
+2017-01-18,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_01182017.htm
+2017-02-01,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2017.htm
+2017-02-08,rbi_policy,RBI policy decision: Sixth Bi-monthly Policy Statement for the year 2016-17,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2017-02-15,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_02152017.htm
+2017-03-15,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2017.htm
+2017-03-15,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_03152017.htm
+2017-04-06,rbi_policy,RBI policy decision: First Bi-monthly Monetary Policy Statement for 2017-18,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2017-04-14,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_04142017.htm
+2017-05-03,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2017.htm
+2017-05-12,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_05122017.htm
+2017-06-07,rbi_policy,RBI policy decision: Second Bi-monthly Monetary Policy Statement for 2017-18,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2017-06-14,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2017.htm
+2017-06-14,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_06142017.htm
+2017-07-14,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_07142017.htm
+2017-07-26,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2017.htm
+2017-08-02,rbi_policy,RBI policy decision: Third Bi-monthly Monetary Policy Statement for 2017-18,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2017-08-11,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_08112017.htm
+2017-09-14,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_09142017.htm
+2017-09-20,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2017.htm
+2017-10-04,rbi_policy,RBI policy decision: Fourth Bi-monthly Monetary Policy Statement for 2017-18,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2017-10-13,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_10132017.htm
+2017-11-01,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2017.htm
+2017-11-15,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_11152017.htm
+2017-12-06,rbi_policy,RBI policy decision: Fifth Bi-monthly Monetary Policy Statement for 2017-18,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2017-12-13,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2017.htm
+2017-12-13,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_12132017.htm
+2018-01-12,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_01122018.htm
+2018-01-31,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2018.htm
+2018-02-07,rbi_policy,RBI policy decision: Sixth Bi-monthly Monetary Policy Statement for 2017-18,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2018-02-14,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_02142018.htm
+2018-03-13,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_03132018.htm
+2018-03-21,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2018.htm
+2018-04-05,rbi_policy,RBI policy decision: First Bi-monthly Monetary Policy Statement for 2018-19,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2018-04-11,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_04112018.htm
+2018-05-02,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2018.htm
+2018-05-10,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_05102018.htm
+2018-06-06,rbi_policy,RBI policy decision: Second Bi-monthly Monetary Policy Statement for 2018-19,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2018-06-12,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_06122018.htm
+2018-06-13,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2018.htm
+2018-07-12,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_07122018.htm
+2018-08-01,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2018.htm
+2018-08-01,rbi_policy,RBI policy decision: Third Bi-monthly Monetary Policy Statement for 2018-19,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2018-08-10,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_08102018.htm
+2018-09-13,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_09132018.htm
+2018-09-26,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2018.htm
+2018-10-05,rbi_policy,RBI policy decision: Fourth Bi-monthly Monetary Policy Statement for 2018-19,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2018-10-11,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_10112018.htm
+2018-11-08,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2018.htm
+2018-11-14,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_11142018.htm
+2018-12-05,rbi_policy,RBI policy decision: Fifth Bi-monthly Monetary Policy Statement for 2018-19,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2018-12-12,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_12122018.htm
+2018-12-19,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2018.htm
+2019-01-11,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_01112019.htm
+2019-01-30,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2019.htm
+2019-02-07,rbi_policy,RBI policy decision: Sixth Bi-monthly Monetary Policy Statement for 2018-19,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2019-02-13,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_02132019.htm
+2019-03-12,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_03122019.htm
+2019-03-20,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2019.htm
+2019-04-04,rbi_policy,RBI policy decision: First Bi-monthly Monetary Policy Statement for 2019-20,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2019-04-10,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_04102019.htm
+2019-05-01,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2019.htm
+2019-05-10,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_05102019.htm
+2019-06-06,rbi_policy,RBI policy decision: Second Bi-monthly Monetary Policy Statement for 2019-20,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2019-06-12,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_06122019.htm
+2019-06-19,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2019.htm
+2019-07-11,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_07112019.htm
+2019-07-31,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2019.htm
+2019-08-07,rbi_policy,RBI policy decision: Third Bi-monthly Monetary Policy Statement for 2019-20,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2019-08-13,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_08132019.htm
+2019-09-12,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_09122019.htm
+2019-09-18,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2019.htm
+2019-10-04,rbi_policy,RBI policy decision: Fourth Bi-monthly Monetary Policy Statement for 2019-20,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2019-10-10,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_10102019.htm
+2019-10-11,fomc,FOMC policy decision (unscheduled),false,2019-10-11,announced on the day,https://www.federalreserve.gov/monetarypolicy/fomchistorical2019.htm
+2019-10-30,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2019.htm
+2019-11-13,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_11132019.htm
+2019-12-05,rbi_policy,RBI policy decision: Fifth Bi-monthly Monetary Policy Statement for 2019-20,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2019-12-11,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2019.htm
+2019-12-11,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_12112019.htm
+2020-01-14,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_01142020.htm
+2020-01-29,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2020.htm
+2020-02-06,rbi_policy,RBI policy decision: Sixth Bi-monthly Monetary Policy Statement for 2019-20,true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2020-02-13,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_02132020.htm
+2020-03-03,fomc,FOMC policy decision (unscheduled),false,2020-03-03,announced on the day,https://www.federalreserve.gov/monetarypolicy/fomchistorical2020.htm
+2020-03-11,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_03112020.htm
+2020-03-15,fomc,FOMC policy decision (unscheduled),false,2020-03-15,announced on the day,https://www.federalreserve.gov/monetarypolicy/fomchistorical2020.htm
+2020-03-23,fomc,FOMC policy decision (unscheduled),false,2020-03-23,announced on the day,https://www.federalreserve.gov/monetarypolicy/fomchistorical2020.htm
+2020-03-27,rbi_policy,"RBI policy decision: Seventh Bi-monthly Monetary Policy Statement, 2019-20 (off-cycle)",false,2020-03-27,announced on the day,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2020-04-10,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_04102020.htm
+2020-04-29,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2020.htm
+2020-05-12,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_05122020.htm
+2020-05-22,rbi_policy,"RBI policy decision: Monetary Policy Statement, 2020-21 (off-cycle)",false,2020-05-22,announced on the day,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2020-06-10,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2020.htm
+2020-06-10,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_06102020.htm
+2020-07-14,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_07142020.htm
+2020-07-29,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2020.htm
+2020-08-06,rbi_policy,"RBI policy decision: RBI Governor’s address Governor’s Statement – August 6, 2020 Resolution of the M",true,,RBI announced review dates in advance,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2020-08-12,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_08122020.htm
+2020-09-11,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_09112020.htm
+2020-09-16,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2020.htm
+2020-10-09,rbi_policy,"RBI policy decision: RBI Governor’s address Governor’s Statement – October 9, 2020 Resolution of the",true,2020-09-28,RBI MPC meeting schedule press release,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2020-10-13,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_10132020.htm
+2020-11-05,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2020.htm
+2020-11-12,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_11122020.htm
+2020-12-04,rbi_policy,"RBI policy decision: Post policy press conference RBI Governor’s address Governor’s Statement, Decemb",true,2020-09-28,RBI MPC meeting schedule press release,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2020-12-10,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_12102020.htm
+2020-12-16,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomchistorical2020.htm
+2021-01-13,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_01132021.htm
+2021-01-27,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+2021-02-05,rbi_policy,"RBI policy decision: Post policy press conference RBI Governor’s address Governor’s Statement, Februa",true,2020-09-28,RBI MPC meeting schedule press release,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2021-02-10,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_02102021.htm
+2021-03-10,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_03102021.htm
+2021-03-17,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+2021-04-07,rbi_policy,"RBI policy decision: RBI Governor’s address Governor’s Statement, April 7, 2021 Resolution of the Mon",true,2021-03-31,RBI MPC meeting schedule press release,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2021-04-13,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_04132021.htm
+2021-04-28,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+2021-05-12,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_05122021.htm
+2021-06-04,rbi_policy,"RBI policy decision: RBI Governor’s address Governor’s Statement, June 4, 2021 Resolution of the Mone",true,2021-03-31,RBI MPC meeting schedule press release,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2021-06-10,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_06102021.htm
+2021-06-16,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+2021-07-13,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_07132021.htm
+2021-07-28,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+2021-08-06,rbi_policy,"RBI policy decision: RBI Governor’s address Governor’s Statement, August 6, 2021 Resolution of the Mo",true,2021-03-31,RBI MPC meeting schedule press release,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2021-08-11,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_08112021.htm
+2021-09-14,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_09142021.htm
+2021-09-22,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+2021-10-08,rbi_policy,"RBI policy decision: RBI Governor’s address Governor’s Statement, October 08, 2021 Resolution of the",true,2021-03-31,RBI MPC meeting schedule press release,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2021-10-13,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_10132021.htm
+2021-11-03,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+2021-11-10,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_11102021.htm
+2021-12-08,rbi_policy,"RBI policy decision: RBI Governor’s address Governor’s Statement: December 08, 2021 Resolution of the",true,2021-03-31,RBI MPC meeting schedule press release,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2021-12-10,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_12102021.htm
+2021-12-15,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+2022-01-12,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_01122022.htm
+2022-01-26,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+2022-02-10,rbi_policy,"RBI policy decision: RBI Governor’s address Governor’s Statement: February 10, 2022 Resolution of the",true,2021-03-31,RBI MPC meeting schedule press release,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2022-02-10,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_02102022.htm
+2022-03-10,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_03102022.htm
+2022-03-16,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+2022-04-08,rbi_policy,"RBI policy decision: RBI Governor’s address Governor’s Statement: April 8, 2022 Resolution of the Mon",true,2022-03-30,RBI MPC meeting schedule press release,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2022-04-12,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_04122022.htm
+2022-05-04,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+2022-05-04,rbi_policy,"RBI policy decision: Monetary Policy Statement, 2022-23 (off-cycle)",false,2022-05-04,announced on the day,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2022-05-11,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_05112022.htm
+2022-06-08,rbi_policy,"RBI policy decision: MPC meeting June 6-8, 2022 (from minutes title)",true,2022-03-30,RBI MPC meeting schedule press release,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2022-06-10,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_06102022.htm
+2022-06-15,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+2022-07-13,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_07132022.htm
+2022-07-27,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+2022-08-05,rbi_policy,RBI policy decision: RBI Governor’s address Governor’s Statement Resolution of the Monetary Policy Co,true,2022-03-30,RBI MPC meeting schedule press release,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2022-08-10,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_08102022.htm
+2022-09-13,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_09132022.htm
+2022-09-21,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+2022-09-30,rbi_policy,RBI policy decision: RBI Governor’s address Governor’s Statement Resolution of the Monetary Policy Co,true,2022-03-30,RBI MPC meeting schedule press release,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2022-10-13,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_10132022.htm
+2022-11-02,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+2022-11-10,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_11102022.htm
+2022-12-07,rbi_policy,"RBI policy decision: RBI Governor’s address Governor’s Statement: December 7, 2022 Resolution of the",true,2022-03-30,RBI MPC meeting schedule press release,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2022-12-13,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_12132022.htm
+2022-12-14,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+2023-01-12,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_01122023.htm
+2023-02-01,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+2023-02-08,rbi_policy,RBI policy decision: RBI Governor’s address Governor’s Statement Resolution of the Monetary Policy Co,true,2022-03-30,RBI MPC meeting schedule press release,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2023-02-14,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_02142023.htm
+2023-03-14,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_03142023.htm
+2023-03-22,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+2023-04-06,rbi_policy,RBI policy decision: RBI Governor’s address Governor’s Statement Resolution of the Monetary Policy Co,true,2023-03-24,RBI MPC meeting schedule press release,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2023-04-12,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_04122023.htm
+2023-05-03,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+2023-05-10,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_05102023.htm
+2023-06-08,rbi_policy,"RBI policy decision: RBI Governor’s address Governor’s Statement: June 8, 2023 Resolution of the Mone",true,2023-03-24,RBI MPC meeting schedule press release,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2023-06-13,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_06132023.htm
+2023-06-14,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+2023-07-12,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_07122023.htm
+2023-07-26,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+2023-08-10,rbi_policy,"RBI policy decision: RBI Governor’s address Governor’s Statement: August 10, 2023 Resolution of the M",true,2023-03-24,RBI MPC meeting schedule press release,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2023-08-10,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_08102023.htm
+2023-09-13,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_09132023.htm
+2023-09-20,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+2023-10-06,rbi_policy,"RBI policy decision: RBI Governor’s address Governor’s Statement: October 6, 2023 Resolution of the M",true,2023-03-24,RBI MPC meeting schedule press release,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2023-10-12,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_10122023.htm
+2023-11-01,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+2023-11-14,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_11142023.htm
+2023-12-08,rbi_policy,RBI policy decision: MPC Press Conference - Governor’s Opening Remarks RBI Governor’s address Governo,true,2023-03-24,RBI MPC meeting schedule press release,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2023-12-12,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_12122023.htm
+2023-12-13,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+2024-01-11,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_01112024.htm
+2024-01-31,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+2024-02-08,rbi_policy,"RBI policy decision: RBI Governor’s address Governor’s Statement: February 8, 2024 Resolution of the",true,2023-03-24,RBI MPC meeting schedule press release,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2024-02-13,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_02132024.htm
+2024-03-12,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_03122024.htm
+2024-03-20,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+2024-04-05,rbi_policy,"RBI policy decision: RBI Governor’s address Governor’s Statement: April 5, 2024 Resolution of the Mon",true,2024-03-27,RBI MPC meeting schedule press release,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2024-04-10,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_04102024.htm
+2024-05-01,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+2024-05-15,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_05152024.htm
+2024-06-07,rbi_policy,"RBI policy decision: RBI Governor’s address Governor’s Statement: June 7, 2024 Resolution of the Mone",true,2024-03-27,RBI MPC meeting schedule press release,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2024-06-12,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+2024-06-12,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_06122024.htm
+2024-07-11,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_07112024.htm
+2024-07-31,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+2024-08-08,rbi_policy,"RBI policy decision: RBI Governor’s address Governor’s Statement: August 8, 2024 Resolution of the Mo",true,2024-03-27,RBI MPC meeting schedule press release,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2024-08-14,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_08142024.htm
+2024-09-11,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_09112024.htm
+2024-09-18,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+2024-10-09,rbi_policy,"RBI policy decision: RBI Governor’s address Governor’s Statement: October 9, 2024 Resolution of the M",true,2024-03-27,RBI MPC meeting schedule press release,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2024-10-10,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_10102024.htm
+2024-11-07,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+2024-11-13,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_11132024.htm
+2024-12-06,rbi_policy,"RBI policy decision: RBI Governor’s address Governor’s Statement: December 6, 2024 Resolution of the",true,2024-03-27,RBI MPC meeting schedule press release,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2024-12-11,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_12112024.htm
+2024-12-18,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+2025-01-15,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_01152025.htm
+2025-01-29,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+2025-02-07,rbi_policy,"RBI policy decision: RBI Governor’s address Governor’s Statement: February 7, 2025 Resolution of the",true,2024-03-27,RBI MPC meeting schedule press release,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2025-02-12,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_02122025.htm
+2025-03-12,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_03122025.htm
+2025-03-19,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+2025-04-09,rbi_policy,"RBI policy decision: RBI Governor’s address Governor’s Statement: April 9, 2025 Resolution of the Mon",true,2025-03-26,RBI MPC meeting schedule press release,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2025-04-10,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_04102025.htm
+2025-05-07,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+2025-05-13,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_05132025.htm
+2025-06-06,rbi_policy,"RBI policy decision: RBI Governor’s address Governor’s Statement: June 6, 2025 Resolution of the Mone",true,2025-03-26,RBI MPC meeting schedule press release,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2025-06-11,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_06112025.htm
+2025-06-18,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+2025-07-15,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_07152025.htm
+2025-07-30,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+2025-08-06,rbi_policy,"RBI policy decision: RBI Governor’s address Governor’s Statement: August 6, 2025 Resolution of the Mo",true,2025-03-26,RBI MPC meeting schedule press release,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2025-08-12,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_08122025.htm
+2025-09-11,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_09112025.htm
+2025-09-17,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+2025-10-01,rbi_policy,"RBI policy decision: RBI Governor’s address Governor’s Statement: October 1, 2025 Resolution of the M",true,2025-03-26,RBI MPC meeting schedule press release,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2025-10-24,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_10242025.htm
+2025-10-29,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+2025-12-05,rbi_policy,"RBI policy decision: RBI Governor’s address Governor’s Statement: December 05, 2025 Resolution of the",true,2025-03-26,RBI MPC meeting schedule press release,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2025-12-10,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+2025-12-18,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_12182025.htm
+2026-01-13,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_01132026.htm
+2026-01-28,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+2026-02-06,rbi_policy,"RBI policy decision: RBI Governor’s address Governor’s Statement: February 06, 2026 Resolution of the",true,2025-03-26,RBI MPC meeting schedule press release,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2026-02-13,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_02132026.htm
+2026-03-11,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_03112026.htm
+2026-03-18,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+2026-04-08,rbi_policy,"RBI policy decision: RBI Governor’s address Governor’s Statement: April 08, 2026 Resolution of the Mo",true,2026-03-23,RBI MPC meeting schedule press release,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2026-04-10,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_04102026.htm
+2026-04-29,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+2026-05-12,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_05122026.htm
+2026-06-05,rbi_policy,"RBI policy decision: RBI Governor’s address Governor’s Statement: June 05, 2026 Resolution of the Mon",true,2026-03-23,RBI MPC meeting schedule press release,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2026-06-10,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_06102026.htm
+2026-06-17,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+2026-07-14,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_07142026.htm
+2026-07-29,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+2026-08-05,rbi_policy,"RBI policy decision: RBI Governor’s address Governor’s Statement: August 5, 2026 Resolution of the Mo",true,2026-03-23,RBI MPC meeting schedule press release,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2026-08-12,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_08122026.htm
+2026-09-11,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_09112026.htm
+2026-09-16,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+2026-10-07,rbi_policy,"RBI policy decision: RBI Governor’s address Governor’s Statement: October 7, 2026 Resolution of the M",true,2026-03-23,RBI MPC meeting schedule press release,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2026-10-14,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_10142026.htm
+2026-10-28,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+2026-11-10,us_cpi,US CPI release,true,,"BLS release schedule, published ahead of the year",https://www.bls.gov/news.release/archives/cpi_11102026.htm
+2026-12-04,rbi_policy,"RBI policy decision: MPC meeting December 2-4, 2026 (schedule released 2026-03-23)",true,2026-03-23,RBI MPC meeting schedule press release,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2026-12-09,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year",https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+2026-12-10,us_cpi,US CPI release (scheduled),true,,BLS release schedule,https://www.bls.gov/schedule/2026/home.htm
+2027-01-13,us_cpi,US CPI release (scheduled),true,,BLS release schedule,https://www.bls.gov/schedule/2027/home.htm
+2027-01-27,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year (tentative)",https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+2027-02-05,rbi_policy,"RBI policy decision: MPC meeting February 3-5, 2027 (schedule released 2026-03-23)",true,2026-03-23,RBI MPC meeting schedule press release,https://www.rbi.org.in/Scripts/Annualpolicy.aspx
+2027-02-11,us_cpi,US CPI release (scheduled),true,,BLS release schedule,https://www.bls.gov/schedule/2027/home.htm
+2027-03-10,us_cpi,US CPI release (scheduled),true,,BLS release schedule,https://www.bls.gov/schedule/2027/home.htm
+2027-03-17,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year (tentative)",https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+2027-04-13,us_cpi,US CPI release (scheduled),true,,BLS release schedule,https://www.bls.gov/schedule/2027/home.htm
+2027-04-28,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year (tentative)",https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+2027-05-12,us_cpi,US CPI release (scheduled),true,,BLS release schedule,https://www.bls.gov/schedule/2027/home.htm
+2027-06-09,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year (tentative)",https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+2027-06-10,us_cpi,US CPI release (scheduled),true,,BLS release schedule,https://www.bls.gov/schedule/2027/home.htm
+2027-07-14,us_cpi,US CPI release (scheduled),true,,BLS release schedule,https://www.bls.gov/schedule/2027/home.htm
+2027-07-28,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year (tentative)",https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+2027-08-11,us_cpi,US CPI release (scheduled),true,,BLS release schedule,https://www.bls.gov/schedule/2027/home.htm
+2027-09-14,us_cpi,US CPI release (scheduled),true,,BLS release schedule,https://www.bls.gov/schedule/2027/home.htm
+2027-09-15,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year (tentative)",https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+2027-10-14,us_cpi,US CPI release (scheduled),true,,BLS release schedule,https://www.bls.gov/schedule/2027/home.htm
+2027-10-27,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year (tentative)",https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+2027-11-10,us_cpi,US CPI release (scheduled),true,,BLS release schedule,https://www.bls.gov/schedule/2027/home.htm
+2027-11-17,fomc,FOMC policy decision,true,,"Federal Reserve meeting calendar, published ahead of the year (tentative)",https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+2027-12-10,us_cpi,US CPI release (scheduled),true,,BLS release schedule,https://www.bls.gov/schedule/2027/home.htm

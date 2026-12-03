@@ -3,6 +3,7 @@
 import { FormEvent, useEffect, useMemo, useRef, useState } from "react";
 
 import { LiveStatus } from "./LiveStatus";
+import { WingspanCard } from "./WingspanCard";
 import { WorkerStatus } from "./WorkerStatus";
 import { PaperStrategyResults } from "./ObservedStrategyPerformance";
 import { LearningLoop } from "./Learning";
@@ -2961,6 +2962,7 @@ export default function Home() {
             window.scrollTo({ top: 0, behavior: "smooth" });
             if (key) void startPaperStrategy(key);
           }} busy={paperBusy} />} /> : null}
+      {token && activeSection === "dashboard" ? <WingspanCard token={token} apiUrl={API_URL} /> : null}
 
       {token && (paperError || paperTicketMessage) ? <div className="paper-toast" role={paperError ? "alert" : "status"}>
         <p>{paperError || paperTicketMessage}</p>

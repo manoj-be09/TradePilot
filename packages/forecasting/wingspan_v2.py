@@ -19,12 +19,17 @@ import json
 from bisect import bisect_left, bisect_right
 from collections import deque
 from collections.abc import Callable, Mapping, Sequence
-from dataclasses import asdict, dataclass
+from dataclasses import asdict, dataclass, field
 from datetime import date
-from math import exp, isfinite, log
+from math import exp, isfinite, log, sqrt
 from pathlib import Path
 
-from packages.forecasting.volatility import day_parts, har_part_row, solve_normal
+from packages.forecasting.volatility import (
+    TRADING_DAYS,
+    day_parts,
+    har_part_row,
+    solve_normal,
+)
 from packages.forecasting.wingspan import (
     BANDS,
     QUANTITIES,
@@ -74,21 +79,50 @@ def load_events(path: Path = EVENTS_CSV) -> list[Event]:
 
 @dataclass(frozen=True)
 class Expiries:
+    """NIFTY expiry days: confirmed history, then listings known before each forecast.
+
+    Up to `through` an expiry counts only if NSE's contract file of that very day carried a
+    contract expiring then (holiday-moved dates drop out) and an earlier sampled file listed
+    it. After `through`, the expiry must be listed in the latest private listing recorded on
+    or before the evening the forecast is issued (`live`, from the nightly job).
+    """
+
     monthly: frozenset[date]
     weekly: frozenset[date]
-    first_seen: Mapping[date, date]  # first sampled contract file that listed the expiry
+    first_seen: Mapping[date, date]
+    through: date = date.max
+    live: Mapping[date, tuple[frozenset[date], frozenset[date]]] = field(default_factory=dict)
+
+    def kind(self, previous: date, target: date) -> str | None:
+        if target <= self.through:
+            seen = self.first_seen.get(target)
+            if seen is None or seen > previous:
+                return None
+            return "monthly" if target in self.monthly else \
+                "weekly" if target in self.weekly else None
+        known = [day for day in self.live if day <= previous]
+        if not known:
+            return None
+        listed, futures = self.live[max(known)]
+        if target not in listed:
+            return None
+        return "monthly" if target in futures else "weekly"
 
 
-def load_expiries(path: Path = EXPIRIES_JSON) -> Expiries:
-    """Confirmed past NIFTY expiries and listed future ones, from NSE contract data."""
+def load_expiries(path: Path = EXPIRIES_JSON, live: Path | None = None) -> Expiries:
+    """The committed expiry history, plus the private live listings when given."""
     raw = json.loads(path.read_text(encoding="utf-8"))
+    through = date.fromisoformat(raw["through"])
+    confirmed = {date.fromisoformat(day) for day in raw["confirmed"]}
     first = {date.fromisoformat(k): date.fromisoformat(v) for k, v in raw["first_seen"].items()}
-    usable = {day for day in first if day.isoformat() in raw["confirmed"]
-              or day.isoformat() not in raw.get("unconfirmed_past", [])}
-    usable = {day for day in usable if day.isoformat() in raw["confirmed"]
-              or day > date.fromisoformat(raw["through"])}
-    monthly = frozenset(day for day in usable if day.isoformat() in raw["monthly"])
-    return Expiries(monthly, frozenset(usable - monthly), first)
+    monthly = frozenset(day for day in confirmed if day.isoformat() in raw["monthly"])
+    listings: dict[date, tuple[frozenset[date], frozenset[date]]] = {}
+    if live is not None and live.exists():
+        for day, row in json.loads(live.read_text(encoding="utf-8")).items():
+            listings[date.fromisoformat(day)] = (
+                frozenset(date.fromisoformat(item) for item in row["listed"]),
+                frozenset(date.fromisoformat(item) for item in row["futures"]))
+    return Expiries(monthly, frozenset(confirmed - monthly), first, through, listings)
 
 
 class EventTerms:
@@ -120,13 +154,9 @@ class EventTerms:
             if event.known_at is not None and event.known_at > previous:
                 continue
             found[{"rbi_policy": "rbi", "fomc": "fomc", "us_cpi": "cpi"}[event.category]] = 1.0
-        if self.expiries is not None:
-            seen = self.expiries.first_seen.get(target)
-            if seen is not None and seen <= previous:
-                if target in self.expiries.monthly:
-                    found["expiry_monthly"] = 1.0
-                elif target in self.expiries.weekly:
-                    found["expiry_weekly"] = 1.0
+        kind = None if self.expiries is None else self.expiries.kind(previous, target)
+        if kind is not None:
+            found[f"expiry_{kind}"] = 1.0
         return found
 
 
@@ -141,6 +171,9 @@ class V2Spec:
     # Matched: overnight US terms (FOMC, CPI) enter only the gap; RBI and expiry terms only
     # the intraday parts. Otherwise every chosen term enters every part in `parts`.
     matched: bool = False
+    # Scaled: each indicator is multiplied by India VIX's daily move (VIX/100/sqrt(252)), so an
+    # event's effect is proportional to the volatility level instead of a fixed size.
+    scaled: bool = False
 
     def describe(self) -> dict[str, object]:
         return spec_json(self)
@@ -149,10 +182,13 @@ class V2Spec:
 OVERNIGHT = frozenset({"fomc", "cpi"})
 
 
-def term_row(spec: V2Spec, values: Mapping[str, float], part: int) -> list[float]:
+def term_row(spec: V2Spec, values: Mapping[str, float], part: int,
+             scale: float = 1.0) -> list[float]:
     """The extra regressors of one part (0 gap, 1 up, 2 down, 3 return)."""
     if part not in spec.parts:
         return []
+    if spec.scaled:
+        values = {name: value * scale for name, value in values.items()}
     names = [name for name in spec.terms
              if not spec.matched or (name in OVERNIGHT) == (part == 0)]
     row = [values[name] for name in names if not name.startswith("expiry")]
@@ -239,7 +275,9 @@ def walk_forward_v2(
                 else None, log_floor=log_floor) for part in range(4)]
             if all(row is not None for row in built):
                 known = terms.values(prev.day, today.day) if terms is not None else None
-                rows = [(row or []) + ([] if known is None else term_row(spec, known, part))
+                daily = (vix_prev or 0.0) / 100 / sqrt(TRADING_DAYS)
+                rows = [(row or []) + ([] if known is None
+                                       else term_row(spec, known, part, daily))
                         for part, row in enumerate(built)]
         scales: tuple[float, float, float, float] | None = None
         raw: Prediction | None = None
@@ -317,13 +355,14 @@ def walk_forward_v2(
     return found
 
 
-def make_runner(spec: V2Spec, events: Sequence[Event], expiries: Expiries | None) -> Callable[
+def make_runner(spec: V2Spec, events: Sequence[Event],
+                expiries: Callable[[], Expiries]) -> Callable[
         [Sequence[CalendarDay], Mapping[date, float], date], DayForecast]:
-    """A daily runner for the frozen v2 spec (fresh event terms on each call)."""
+    """A daily runner for the frozen v2 spec (expiry listings re-read on each call)."""
 
     def run(calendar: Sequence[CalendarDay], vix: Mapping[date, float],
             target: date) -> DayForecast:
-        terms = EventTerms(events, expiries)
+        terms = EventTerms(events, expiries())
         return walk_forward_v2(calendar, vix, spec, terms, report_from=target)[0]
 
     return run
@@ -331,4 +370,5 @@ def make_runner(spec: V2Spec, events: Sequence[Event], expiries: Expiries | None
 
 def spec_json(spec: V2Spec) -> dict[str, object]:
     return {"base": asdict(spec.base), "terms": list(spec.terms), "parts": list(spec.parts),
-            "pooled_expiry": spec.pooled_expiry, "matched": spec.matched}
+            "pooled_expiry": spec.pooled_expiry, "matched": spec.matched,
+            "scaled": spec.scaled}

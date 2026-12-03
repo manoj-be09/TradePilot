@@ -21,6 +21,7 @@ from sqlalchemy.exc import IntegrityError
 from sqlalchemy.orm import Session, sessionmaker
 
 from packages.database.models import WingspanForecast, WingspanOutcome
+from packages.forecasting.nse_expiries import record_listing
 from packages.forecasting.scoring import diebold_mariano
 from packages.forecasting.wingspan import PRICES, PROBABILITIES
 from packages.forecasting.wingspan_daily import (
@@ -165,6 +166,13 @@ def run_daily(factory: sessionmaker[Session], models: Sequence[ModelVersion], no
         except (SourceError, OSError, ValueError) as error:
             run.problems.append(f"inputs: {type(error).__name__}: {error}")
             problem = "source_unavailable"
+    if fetch and plan.latest is not None:
+        try:  # private listing of NIFTY expiries for the frozen v2 model's expiry terms
+            run.problems.extend([] if record_listing(plan.latest).startswith(("recorded",
+                                                                              "already"))
+                                else [f"expiry listing for {plan.latest} not posted yet"])
+        except (OSError, ValueError, KeyError) as error:
+            run.problems.append(f"expiry listing: {type(error).__name__}")
     with factory() as session:
         if inputs is not None:
             run.attached = attach_outcomes(session, inputs, now)

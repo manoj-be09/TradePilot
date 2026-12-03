@@ -93,7 +93,7 @@ def _spec(arguments: argparse.Namespace) -> V2Spec:
         raise SystemExit(f"Unknown term; choose from {TERMS}")
     parts = tuple(int(part) for part in arguments.parts.split(","))
     return V2Spec(V1_SPEC, terms=terms, parts=parts, pooled_expiry=arguments.pooled,
-                  matched=arguments.matched)
+                  matched=arguments.matched, scaled=arguments.scaled)
 
 
 def _event_day(forecast: DayForecast, terms: EventTerms) -> bool:
@@ -211,10 +211,11 @@ def design(arguments: argparse.Namespace) -> int:
     print(json.dumps({"trial": entry["trial"], "name": arguments.name, **headline}))
     for code in INDICES:
         pair = scores[code]["v2_vs_v1"]
+        p_value = pair["all"]["qlike_range"]["dm_p"]
         print(f"  {code}: qlike v2 {scores[code]['v2']['means']['qlike_range']:.4f} "
               f"v1 {scores[code]['v1']['means']['qlike_range']:.4f} "
               f"change {100 * pair['all']['qlike_range']['change']:+.2f}% "
-              f"(p={pair['all']['qlike_range']['dm_p']:.3f}); pinball change "
+              f"(p={'n/a' if p_value is None else f'{p_value:.3f}'}); pinball change "
               f"{100 * pair['all']['pinball_prices']['change']:+.2f}%; event sessions "
               f"{pair['event_sessions']['count']} qlike change "
               f"{100 * pair['event_sessions']['qlike_range']['change']:+.2f}%")
@@ -253,7 +254,7 @@ def indicative() -> int:
     spec = V2Spec(V1_SPEC, terms=tuple(frozen["spec"]["terms"]),
                   parts=tuple(frozen["spec"]["parts"]),
                   pooled_expiry=frozen["spec"]["pooled_expiry"],
-                  matched=frozen["spec"]["matched"])
+                  matched=frozen["spec"]["matched"], scaled=frozen["spec"]["scaled"])
     scores = run_pair(spec, SEEN_START, SEEN_END, _inputs(SEEN_END))
     path = WORK / "indicative_2023_2026.json"
     path.write_text(json.dumps({"label": "indicative: period already seen", "scores": scores},
@@ -271,6 +272,7 @@ def main() -> int:
     run.add_argument("--parts", default="0,1,2,3")
     run.add_argument("--pooled", action="store_true")
     run.add_argument("--matched", action="store_true")
+    run.add_argument("--scaled", action="store_true")
     chosen = commands.add_parser("freeze")
     chosen.add_argument("--trial", type=int, required=True)
     commands.add_parser("indicative")

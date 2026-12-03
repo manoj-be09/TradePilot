@@ -13,67 +13,16 @@ only; nothing here feeds trading.
 """
 
 import argparse
-import csv
-import io
 import json
 import sys
 import time
-import urllib.error
-import urllib.request
-import zipfile
-from datetime import date, datetime
+from datetime import date
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
+from packages.forecasting.nse_expiries import fetch, nifty_expiries  # noqa: E402
 from packages.forecasting.wingspan_daily import build_inputs  # noqa: E402
-
-_HOST = "https://nsearchives.nseindia.com/"
-_UDIFF_FROM = date(2024, 7, 8)  # NSE moved F&O bhavcopies to the UDiFF format that day
-_AGENT = "research-script/1.0"
-
-
-def bhavcopy_url(day: date) -> str:
-    if day >= _UDIFF_FROM:
-        return f"{_HOST}content/fo/BhavCopy_NSE_FO_0_0_0_{day:%Y%m%d}_F_0000.csv.zip"
-    month = day.strftime("%b").upper()
-    return (f"{_HOST}content/historical/DERIVATIVES/{day:%Y}/{month}/"
-            f"fo{day:%d}{month}{day:%Y}bhav.csv.zip")
-
-
-def fetch(day: date) -> bytes | None:
-    request = urllib.request.Request(bhavcopy_url(day), headers={"User-Agent": _AGENT})
-    try:
-        with urllib.request.urlopen(request, timeout=90) as response:  # noqa: S310  # nosec B310
-            return bytes(response.read())
-    except urllib.error.HTTPError as error:
-        if error.code == 404:
-            return None
-        raise
-
-
-def nifty_expiries(raw: bytes) -> tuple[set[date], set[date]]:
-    """(every NIFTY index-derivative expiry listed, those with a NIFTY future) in one file."""
-    archive = zipfile.ZipFile(io.BytesIO(raw))
-    text = archive.read(archive.namelist()[0]).decode("utf-8-sig")
-    listed: set[date] = set()
-    futures: set[date] = set()
-    for row in csv.DictReader(io.StringIO(text)):
-        if "TckrSymb" in row:
-            if row["TckrSymb"] != "NIFTY" or row["FinInstrmTp"] not in ("IDF", "IDO"):
-                continue
-            expiry = date.fromisoformat(row["XpryDt"])
-            future = row["FinInstrmTp"] == "IDF"
-        else:
-            if row.get("SYMBOL", "").strip() != "NIFTY" or row.get("INSTRUMENT", "").strip() \
-                    not in ("FUTIDX", "OPTIDX"):
-                continue
-            expiry = datetime.strptime(row["EXPIRY_DT"].strip(), "%d-%b-%Y").date()
-            future = row["INSTRUMENT"].strip() == "FUTIDX"
-        listed.add(expiry)
-        if future:
-            futures.add(expiry)
-    return listed, futures
 
 
 def main() -> int:

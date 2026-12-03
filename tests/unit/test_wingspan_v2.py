@@ -80,3 +80,24 @@ def test_event_terms_run_through_the_loop():
     found = walk_forward_v2(days, vix, V2Spec(SPEC, terms=("fomc", "expiry_weekly")),
                             EventTerms(events, None), report_from=days[380].day)
     assert sum(item.wingspan is not None for item in found) > 100
+
+
+def test_after_the_committed_history_only_the_latest_listing_before_issue_counts():
+    listing = {date(2026, 12, 4): (frozenset({date(2026, 12, 8), date(2026, 12, 29)}),
+                                   frozenset({date(2026, 12, 29)})),
+               date(2026, 12, 7): (frozenset({date(2026, 12, 29)}),
+                                   frozenset({date(2026, 12, 29)}))}
+    expiries = Expiries(frozenset(), frozenset(), {}, date(2026, 12, 2), listing)
+    # 8 Dec was listed on the 4th but dropped by the 7th (moved): the later listing wins.
+    assert expiries.kind(date(2026, 12, 4), date(2026, 12, 8)) == "weekly"
+    assert expiries.kind(date(2026, 12, 7), date(2026, 12, 8)) is None
+    assert expiries.kind(date(2026, 12, 28), date(2026, 12, 29)) == "monthly"
+    assert expiries.kind(date(2026, 12, 3), date(2026, 12, 29)) is None  # nothing known yet
+
+
+def test_committed_expiry_history_is_confirmed_contract_data():
+    from packages.forecasting.wingspan_v2 import load_expiries
+    expiries = load_expiries()
+    assert len(expiries.monthly) > 200 and len(expiries.weekly) > 300
+    assert date(2008, 12, 25) not in expiries.monthly | expiries.weekly  # moved for Christmas
+    assert all(day <= expiries.through for day in expiries.monthly | expiries.weekly)

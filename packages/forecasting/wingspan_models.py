@@ -11,6 +11,7 @@ import hashlib
 import json
 from pathlib import Path
 
+from packages.forecasting.nse_expiries import LIVE
 from packages.forecasting.wingspan_daily import V1, V1_SPEC, ModelVersion
 from packages.forecasting.wingspan_study import CALCULATION_FILES, ROOT
 from packages.forecasting.wingspan_v2 import (
@@ -46,11 +47,12 @@ def frozen_v2() -> ModelVersion | None:
     if spec["base"] != V1_SPEC.describe():
         raise ValueError("The frozen v2 spec must build on frozen v1")
     v2 = V2Spec(V1_SPEC, terms=tuple(spec["terms"]), parts=tuple(spec["parts"]),
-                pooled_expiry=spec["pooled_expiry"], matched=spec["matched"])
+                pooled_expiry=spec["pooled_expiry"], matched=spec["matched"],
+                scaled=spec["scaled"])
     return ModelVersion(
         key=frozen["model_key"], spec=spec, calculation_digest=frozen["calculation_digest"],
         calculation=v2_calculation_digest,
-        runner=make_runner(v2, load_events(), load_expiries()))
+        runner=make_runner(v2, load_events(), lambda: load_expiries(live=LIVE)))
 
 
 def active_models() -> tuple[ModelVersion, ...]:

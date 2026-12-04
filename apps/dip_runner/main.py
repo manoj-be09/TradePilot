@@ -116,7 +116,7 @@ class DipRunner:
         contracts = await self.provider.get_option_contracts("NIFTY")
         expiry = None
         for candidate in sorted({item.expiry for item in contracts if item.expiry > today}):
-            if await self._sessions_after(today, candidate) >= MIN_SESSIONS:
+            if await self._sessions_after(today, candidate) >= self.min_sessions:
                 expiry = candidate
                 break
         if expiry is None:
@@ -147,7 +147,7 @@ class DipRunner:
         strikes = choose_strikes(chain)
         return None if strikes is None else spread_request(expiry, strikes)
 
-    key_prefix, name, label = "dip_v1", NAME, "Dip call spread"
+    key_prefix, name, label, min_sessions = "dip_v1", NAME, "Dip call spread", MIN_SESSIONS
 
     async def _open(self, request: PaperTradeCreateRequest, today: date) -> str:
         with self.factory() as session:

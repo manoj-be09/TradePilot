@@ -48,6 +48,8 @@ DIP_CONFIG = Path("work/dip-spread-paper.json")
 VIXCRUSH_CONFIG = Path("work/vixcrush-paper.json")
 # Claude's trend-cheap call spread on its own account, on the owner's word (4 Dec 2026).
 TREND_CHEAP_CONFIG = Path("work/trend-cheap-paper.json")
+# Tail hedge, narrow condor and weekly put credit spread on one account (owner, 7 Dec 2026).
+FAMOUS_CONFIG = Path("work/famous-paper.json")
 
 
 @dataclass(frozen=True)
@@ -106,6 +108,8 @@ def local_services(python: str, windows: bool = sys.platform == "win32") -> list
           if VIXCRUSH_CONFIG.exists() else []),
         *([Service("trend-cheap-runner", (python, "-u", "-m", "apps.trend_cheap_runner.main"))]
           if TREND_CHEAP_CONFIG.exists() else []),
+        *([Service("famous-runner", (python, "-u", "-m", "apps.famous_runner.main"))]
+          if FAMOUS_CONFIG.exists() else []),
         Service("recorder", (python, "-u", "-m", "apps.recorder.main",
                              "--data-dir", "work/recorder-data")),
         Service("alert-relay", (python, "-u", "-m", "apps.alert_relay.main")),

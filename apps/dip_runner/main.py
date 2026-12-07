@@ -32,6 +32,7 @@ from packages.market_data.contracts import (
     MarketDataProviderError,
     MarketDataUnavailable,
     OptionChain,
+    OptionContract,
 )
 from packages.paper_trading.night_condor import paper_name
 from packages.paper_trading.option_policy import OptionExitPolicy
@@ -83,6 +84,7 @@ class DipRunner:
         self.factory, self.provider, self.open_trade = factory, provider, open_trade
         self.user_email = user_email.strip().lower()
         self.finished: date | None = None
+        self.contracts: list[OptionContract] = []
 
     async def _closes(self, today: date) -> list[Decimal]:
         start = datetime.combine(today - timedelta(days=20), time(0), IST)
@@ -114,6 +116,7 @@ class DipRunner:
             self.finished = today
             return "WINDOW_PASSED"
         contracts = await self.provider.get_option_contracts("NIFTY")
+        self.contracts = list(contracts)  # lot sizes for rules that size a target from the chain
         expiry = None
         for candidate in sorted({item.expiry for item in contracts if item.expiry > today}):
             if await self._sessions_after(today, candidate) >= self.min_sessions:
